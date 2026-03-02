@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:practice/screens/login_screen.dart';
 import 'package:practice/screens/register_screen.dart';
+import 'package:practice/themes/theme.dart';
 import 'package:practice/widgets/welcom_button.dart';
 import '../widgets/custom_scafold.dart';
 
@@ -48,10 +49,22 @@ class WelcomeScreen extends StatelessWidget {
 
               child: Row(
                 children: [
-                  Expanded(child: WelcomButton(buttonText: "Sign In",
-                  onTap: LoginScreen(),color: Colors.transparent,textColor: Colors.white,)),
-                  Expanded(child: WelcomButton(buttonText: "Sign Up",
-                  onTap: RegisterScreen(),color: Colors.white,textColor: Colors.blue,)),
+                  Expanded(
+                    child: WelcomButton(
+                      buttonText: "Sign In",
+                      onTap: LoginScreen(),
+                      color: Colors.transparent,
+                      textColor: Colors.white,
+                    ),
+                  ),
+                  Expanded(
+                    child: WelcomButton(
+                      buttonText: "Sign Up",
+                      onTap: RegisterScreen(),
+                      color: Colors.white,
+                      textColor: lightColorScheme.primary,
+                    ),
+                  ),
                 ],
               ),
             ),
